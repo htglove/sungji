@@ -1,0 +1,22 @@
+title: 올댓폰 지역별 휴대폰 성지
+description: 구·동 단위로 정리한 휴대폰 성지 시세표 안내. 올댓폰 인증 시세표와 지역 시세표 게시판 보는 법을 동네별로 정리합니다.
+url: "https://sungji.allthatphone.com"
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+keyword: 휴대폰 성지
+cafe_url: "https://cafe.naver.com/cutebell"
+main_blog_url: "https://htglove.github.io/"
+pricenote_url: "https://allthatphone.github.io/"
+pricenote_about_url: "https://allthatphone.github.io/about/"
+sister_url: "https://phone.allthatphone.com/"
+sister_name: 동네 핸드폰 성지 가이드
+author:
+  name: 올댓폰
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+future: false
+exclude: [GUIDE.md, regions.md, README.md]
+naver_verification: ""
+google_verification: ""

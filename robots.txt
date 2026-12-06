@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sungji.allthatphone.com/sitemap.xml
